@@ -1,0 +1,6 @@
+## Interface: 30300
+## Title: Guild Manager
+## Notes: Окно управления гильдией для 3.3.5a v1.2
+## Author: Алексей vk.ru/telos123 гильдия Звуки мира
+## SavedVariables: GuildManagerDB
+Guild_Manager.lua
